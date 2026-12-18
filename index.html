@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Explore World Travel</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+    <h2>ExploreWorld</h2>
+    <nav>
+        <a href="#home">Home</a>
+        <a href="#destinations">Destinations</a>
+        <a href="#booking">Booking</a>
+    </nav>
+</header>
+
+<section class="hero" id="home">
+    <div class="hero-content">
+        <h1>Explore The Beautiful World</h1>
+        <p>Discover new places and create unforgettable memories.</p>
+        <a href="#destinations" class="btn">Explore Now</a>
+    </div>
+</section>
+
+<section id="destinations">
+    <h2>Popular Destinations</h2>
+
+    <div class="cards">
+        <div class="card">
+            <img src="https://images.unsplash.com/photo-1507525428034-b723cf961d3e?w=600">
+            <h3>Goa Beach</h3>
+            <p>Beautiful beaches and sunset views.</p>
+        </div>
+
+        <div class="card">
+            <img src="https://images.unsplash.com/photo-1548013146-72479768bada?w=600">
+            <h3>Taj Mahal</h3>
+            <p>Explore India's beautiful history.</p>
+        </div>
+
+        <div class="card">
+            <img src="https://images.unsplash.com/photo-1464822759023-fed622ff2c3b?w=600">
+            <h3>Mountain</h3>
+            <p>Enjoy nature and peaceful mountains.</p>
+        </div>
+    </div>
+</section>
+
+<section id="booking">
+    <h2>Book Your Trip</h2>
+
+    <form id="bookingForm">
+        <input type="text" id="name" placeholder="Your Name" required>
+
+        <input type="text" id="destination"
+        placeholder="Destination" required>
+
+        <input type="date" id="date" required>
+
+        <input type="number" id="people"
+        placeholder="Number of People" min="1" required>
+
+        <button type="submit">Book Now</button>
+    </form>
+
+    <p id="result"></p>
+</section>
+
+<footer>
+    <p>© 2026 ExploreWorld | Travel Website</p>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
